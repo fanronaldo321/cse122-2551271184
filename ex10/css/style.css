@@ -1,0 +1,124 @@
+:root {
+  --mau-xanh-dam: #0f766e;
+  --mau-vien: #cbd5e1;
+  --mau-nen-nut-phu: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  padding: 32px 12px;
+  background-color: #eef2f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+header {
+  background-color: var(--mau-xanh-dam);
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+header h1 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+header p {
+  font-size: 13px;
+  margin: 0;
+  opacity: 0.9;
+}
+
+form {
+  padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.o-nhap {
+  margin-bottom: 16px;
+}
+
+.o-nhap label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.o-nhap input,
+.o-nhap select,
+.o-nhap textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid var(--mau-vien);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.o-nhap input:focus,
+.o-nhap select:focus,
+.o-nhap textarea:focus {
+  outline: 2px solid var(--mau-xanh-dam);
+  border-color: var(--mau-xanh-dam);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.dong-dong-y {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 4px 0 18px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.dong-nut button {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dong-nut button[type="submit"] {
+  background-color: var(--mau-xanh-dam);
+  color: #FFFFFF;
+}
+
+.dong-nut button[type="reset"] {
+  background-color: var(--mau-nen-nut-phu);
+  color: #334155;
+}
+
+@media (max-width: 600px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

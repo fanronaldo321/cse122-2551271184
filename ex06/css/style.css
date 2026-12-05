@@ -1,0 +1,81 @@
+:root {
+    --bg-page: #FAF3E0;
+    --primary-orange: #E65100;
+    --row-odd: #FFFFFF;
+    --row-even: #FDF8EF;
+    --border-row: #E0D6C2;
+    --text-light: #FFFFFF;
+}
+
+body {
+    font-family: 'Times New Roman', Georgia, serif;
+    background-color: var(--bg-page);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 920px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    color: var(--primary-orange);
+    text-align: center;
+    font-size: 26px;
+    margin: 0 0 24px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.bo-cuc img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+table {
+    width: 100%;
+    background-color: var(--row-odd);
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+thead th {
+    background-color: var(--primary-orange);
+    color: var(--text-light);
+    font-weight: bold;
+    padding: 9px 12px;
+    text-align: left;
+}
+
+thead th:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+tbody tr {
+    border-bottom: 1px solid var(--border-row);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--row-even);
+}
+
+tbody td {
+    padding: 9px 12px;
+}
+
+tbody td:first-child {
+    text-align: center;
+}

@@ -1,0 +1,76 @@
+
+:root {
+    --bg-page: #FEFDEB;
+    --title-bg: #FEDAE9;
+    --title-color: #D30114;
+    --verse-blue: #0025CB;
+    --verse-red: #D30114;
+    --rule-color: #88A0DD;
+
+    --font-serif: "Times New Roman", "Noto Serif", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    font-family: var(--font-serif);
+    padding: 24px;
+}
+
+.poem {
+    width: 100%;
+    max-width: 860px;
+    background-color: var(--bg-page);
+    text-align: center;
+    padding: 24px 20px;
+}
+
+.poem h1 {
+    background-color: var(--title-bg);
+    color: var(--title-color);
+    font-family: var(--font-serif);
+    font-weight: bold;
+    font-style: normal;
+    text-transform: uppercase;
+    font-size: 2.6rem;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 18px 24px;
+    margin: 0 0 28px;
+}
+
+.stanza {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.35rem;
+    line-height: 1.7;
+    text-align: center;
+    margin: 0;
+}
+
+.stanza--blue {
+    color: var(--verse-blue);
+}
+
+.stanza--red {
+    color: var(--verse-red);
+}
+
+.poem hr {
+    border: 0;
+    border-top: 2px solid var(--rule-color);
+    width: 50%;
+    margin: 24px auto;
+}
