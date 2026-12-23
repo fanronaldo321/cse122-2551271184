@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fdf8ef;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #3e3a33;
+}
+
+main.bai-viet {
+  max-width: 860px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+figure.anh-trai {
+  margin: 0;
+}
+
+figure.anh-trai img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+h1 {
+  color: #C9A227;
+  font-size: 28px;
+  margin: 4px 0 16px;
+  text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.35);
+}
+
+div.hop-van-ban {
+  border: 2px dashed #E07B00;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 18px 20px;
+}
+
+div.hop-van-ban p {
+  margin: 0 0 14px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+div.hop-van-ban p:last-child { margin-bottom: 0; }
+
+mark.nhan {
+  background: transparent;
+  color: #d32f2f;
+  font-weight: bold;
+}
