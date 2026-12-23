@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20: Phòng lab Filter &amp; Transform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bộ lọc sóng nước bằng SVG: feTurbulence + feDisplacementMap -->
+  <svg width="0" height="0" style="position:absolute">
+    <filter id="song">
+      <feTurbulence type="fractalNoise" baseFrequency="0.01 0.08" numOctaves="2" result="noise">
+        <animate attributeName="baseFrequency" dur="8s" values="0.01 0.08;0.03 0.12;0.01 0.08" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18"/>
+    </filter>
+  </svg>
+
+  <h1>Phòng lab Hiệu ứng ảnh</h1>
+
+  <div class="khung-anh">
+    <img id="anh" src="images/hoahong.gif" alt="Hoa hồng">
+    <p class="chu-long">Special For You</p>
+  </div>
+
+  <div class="thanh-nut" id="thanh-nut">
+    <button data-loc="grayscale(1)" class="dang-chon">Gray</button>
+    <button data-loc="grayscale(1) brightness(1.6) contrast(2.2) invert(0.15)">Xray</button>
+    <button data-loc="invert(1)">Invert</button>
+    <button data-bien-hinh="scaleX(-1)">FlipH</button>
+    <button data-bien-hinh="scaleY(-1)">FlipV</button>
+    <button data-loc="drop-shadow(0 0 14px #ffd54f) brightness(1.15)">Glow</button>
+    <button data-loc="drop-shadow(8px 8px 6px rgba(0,0,0,0.6))">Shadow</button>
+    <button data-loc="drop-shadow(3px 3px 0 #000) drop-shadow(-3px -3px 0 #000)">Bold Shadow</button>
+    <button data-loc="drop-shadow(0 14px 18px rgba(0,0,0,0.55))">DropShadow</button>
+    <button data-loc="blur(4px)">Blur</button>
+    <button data-loc="url(#song)">Wave</button>
+    <button data-loc="grayscale(1) opacity(0.55)">Mask</button>
+    <button data-loc="opacity(0.25)">Alpha</button>
+  </div>
+
+  <script>
+    var anh = document.getElementById("anh");
+    var nut = document.querySelectorAll("#thanh-nut button");
+
+    nut.forEach(function (b) {
+      b.addEventListener("click", function () {
+        nut.forEach(function (x) { x.classList.remove("dang-chon"); });
+        b.classList.add("dang-chon");
+
+        if (b.dataset.loc) {
+          anh.style.filter = b.dataset.loc;
+          anh.style.transform = "";
+        } else {
+          anh.style.filter = "";
+          anh.style.transform = b.dataset.bienHinh;
+        }
+      });
+    });
+
+    // Mặc định: Gray
+    anh.style.filter = "grayscale(1)";
+  </script>
+</body>
+</html>
