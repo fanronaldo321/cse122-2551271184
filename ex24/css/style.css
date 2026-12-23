@@ -1,0 +1,128 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 40px 20px 70px;
+  background: #f5f6fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #111827;
+}
+
+header.tieu-de {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+header.tieu-de h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+header.tieu-de p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.luoi-goi {
+  max-width: 980px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+article.plan {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 22px rgba(17, 24, 39, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article.plan.hot {
+  border: 2px solid #4f46e5;
+  transform: translateY(-10px);
+  box-shadow: 0 16px 34px rgba(79, 70, 229, 0.22);
+}
+
+p.nhan-goi {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #4f46e5;
+}
+
+article.plan h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+p.gia {
+  margin: 0 0 18px;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+p.gia span {
+  font-size: 15px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+ul.quyen-loi {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  flex: 1;
+}
+
+ul.quyen-loi li {
+  padding: 8px 0 8px 26px;
+  border-top: 1px dashed #eceef4;
+  font-size: 15px;
+  position: relative;
+}
+
+ul.quyen-loi li::before {
+  content: "✓";
+  position: absolute;
+  left: 4px;
+  color: #16a34a;
+  font-weight: bold;
+}
+
+a.nut {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 600;
+  background: #eef2ff;
+  color: #4f46e5;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+a.nut:hover {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+article.plan.hot a.nut {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+article.plan.hot a.nut:hover {
+  background: #4338ca;
+}
+
+@media (max-width: 768px) {
+  .luoi-goi { grid-template-columns: 1fr; }
+  article.plan.hot { transform: none; }
+}
