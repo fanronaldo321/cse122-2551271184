@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 22: Chế độ Tối / Sáng bằng biến CSS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="thanh-dau">
+    <h1>Chế độ Tối / Sáng</h1>
+    <button class="cong-gat" id="cong-gat" aria-label="Bật/tắt chế độ tối">
+      <span class="num"></span>
+    </button>
+  </div>
+
+  <div class="luoi-the">
+    <article class="the">
+      <h2>Biến CSS (CSS Variables)</h2>
+      <p>Toàn bộ màu sắc được khai báo một lần trong <code>:root</code>. Khi cần
+        đổi bảng màu, chỉ việc định nghĩa lại các biến trong <code>body.toi</code>
+        mà không phải sửa từng quy tắc riêng lẻ.</p>
+    </article>
+
+    <article class="the">
+      <h2>Chuyển đổi bằng JavaScript</h2>
+      <p>Nút gạt chỉ làm một việc duy nhất: thêm hoặc bớt class <code>toi</code>
+        trên thẻ <code>body</code>. JavaScript gần như không chạm vào màu sắc nào.</p>
+    </article>
+
+    <article class="the">
+      <h2>Chuyển màu mượt</h2>
+      <p>Nhờ khai báo <code>transition</code> trên nền và chữ, mọi thay đổi chủ đề
+        diễn ra mượt mà thay vì nhảy cụt giữa hai trạng thái.</p>
+    </article>
+  </div>
+
+  <footer class="trang-thai" id="trang-thai">Đang ở chế độ Sáng ☀️</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

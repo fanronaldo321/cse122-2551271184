@@ -1,0 +1,118 @@
+* { box-sizing: border-box; }
+
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 30px 20px 60px;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", Arial, sans-serif;
+  transition: background 0.45s ease, color 0.45s ease;
+}
+
+.thanh-dau {
+  max-width: 900px;
+  margin: 0 auto 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.cong-gat {
+  width: 64px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid var(--vien);
+  background: var(--the);
+  cursor: pointer;
+  position: relative;
+  padding: 0;
+  transition: background 0.3s ease;
+}
+
+.cong-gat .num {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition: left 0.3s ease;
+}
+
+body.toi .cong-gat { background: var(--nhan); }
+body.toi .cong-gat .num { left: 35px; }
+
+.luoi-the {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.the {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 12px;
+  padding: 18px;
+  transition: background 0.45s ease, border-color 0.45s ease;
+}
+
+.the h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: var(--nhan);
+  transition: color 0.45s ease;
+}
+
+.the p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.the code {
+  background: rgba(127, 127, 127, 0.18);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 13px;
+}
+
+.trang-thai {
+  max-width: 900px;
+  margin: 26px auto 0;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--nhan);
+  transition: color 0.45s ease;
+}
+
+@media (max-width: 768px) {
+  .luoi-the { grid-template-columns: 1fr; }
+}
