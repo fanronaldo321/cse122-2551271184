@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 17: Form đăng ký có kiểm tra hợp lệ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="the-dk" id="form-dk" novalidate>
+    <h2>Đăng ký thành viên</h2>
+
+    <label for="in-hoten">Họ và tên</label>
+    <input type="text" id="in-hoten" name="hoten" placeholder="Nguyễn Văn An">
+    <div class="thong-bao" id="tb-hoten"></div>
+
+    <label for="in-email">Email</label>
+    <input type="text" id="in-email" name="email" placeholder="ban@example.com">
+    <div class="thong-bao" id="tb-email"></div>
+
+    <label for="in-mk">Mật khẩu</label>
+    <input type="password" id="in-mk" name="matkhau" placeholder="Ít nhất 6 ký tự">
+    <div class="thong-bao" id="tb-mk"></div>
+
+    <label for="in-lai">Nhập lại mật khẩu</label>
+    <input type="password" id="in-lai" name="nhaplai" placeholder="Nhập lại mật khẩu">
+    <div class="thong-bao" id="tb-lai"></div>
+
+    <button type="submit" class="nut-gui">Gửi đăng ký</button>
+  </form>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
